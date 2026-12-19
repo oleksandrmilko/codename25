@@ -2,6 +2,10 @@
   <img src="assets/vistager-banner.png" alt="Vistager – virtual staging before and after" width="100%">
 </p>
 
+<p align="center">
+  <img src="assets/vistager-examples.png" alt="Vistager before and after examples" width="100%">
+</p>
+
 # Team
 ## IT guys:
 - **[Mykhailo Lapko](https://www.linkedin.com/in/mykhailo-lapko-6928a726b/)**: Motivated DevOps, developed a boatload of algorithms for the app. Pure fun and pleasure to work with.
