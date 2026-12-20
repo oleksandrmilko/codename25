@@ -16,7 +16,7 @@
   <img src="assets/vistager-how-it-works.png" alt="How Vistager works: 8 steps from an empty-room photo to a staged render" width="100%">
 </p>
 
-## What we tried along the way
+## Quite a journey
 
 <p align="center">
   <img src="assets/vistager-what-we-tried.png" alt="What we tried: Stable Diffusion, IC-Light and Blender lighting compared, plus each stage then and now" width="100%">
