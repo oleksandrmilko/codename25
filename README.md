@@ -1,9 +1,25 @@
+## Examples
+
 <p align="center">
   <img src="assets/vistager-banner.png" alt="Vistager – virtual staging before and after" width="100%">
 </p>
 
+## Why this is cool
+
 <p align="center">
   <img src="assets/vistager-examples.png" alt="Vistager before and after examples" width="100%">
+</p>
+
+## How it works
+
+<p align="center">
+  <img src="assets/vistager-how-it-works.png" alt="How Vistager works: 8 steps from an empty-room photo to a staged render" width="100%">
+</p>
+
+## What we tried along the way
+
+<p align="center">
+  <img src="assets/vistager-what-we-tried.png" alt="What we tried: Stable Diffusion, IC-Light and Blender lighting compared, plus each stage then and now" width="100%">
 </p>
 
 # Team
